@@ -1,0 +1,727 @@
+/**
+ * School Form Plugin - Frontend Styles
+ * Modern Minimalist Design
+ */
+
+/* CSS Reset ve Temel Stiller */
+* {
+    box-sizing: border-box;
+}
+
+/* Ana Form Konteyner */
+.school-form, .appointment-form, .appointment-form-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0;
+    background: transparent;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+/* Form Başlığı */
+.form-title, .appointment-form-container h3 {
+    text-align: center;
+    color: #1a1a1a;
+    font-size: 28px;
+    font-weight: 300;
+    margin: 0 0 40px 0;
+    letter-spacing: -0.3px;
+}
+
+.form-subtitle, .appointment-form-description {
+    text-align: center;
+    color: #666;
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0 0 50px 0;
+    line-height: 1.5;
+}
+
+/* Takvim Konteyner */
+.appointment-calendar {
+    background: #fff;
+    border: 1px solid #e1e5e9;
+    border-radius: 12px;
+    margin-bottom: 40px;
+    overflow: hidden;
+}
+
+/* Takvim Başlığı */
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px;
+    background: #f8f9fa;
+    border-bottom: 1px solid #e1e5e9;
+}
+
+.calendar-title {
+    font-size: 18px;
+    font-weight: 500;
+    margin: 0;
+    color: #1a1a1a;
+}
+
+.calendar-nav {
+    background: transparent;
+    border: 1px solid #d1d5db;
+    color: #374151;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.calendar-nav:hover {
+    background: #f3f4f6;
+    border-color: #9ca3af;
+}
+
+/* Gün Başlıkları */
+.calendar-days-header {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    background: #f8f9fa;
+    border-bottom: 1px solid #e1e5e9;
+}
+
+.calendar-day-header {
+    padding: 12px 8px;
+    text-align: center;
+    font-weight: 500;
+    color: #6b7280;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Takvim Günleri */
+.calendar-days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    background: #fff;
+}
+
+.calendar-day {
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #f3f4f6;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 400;
+    color: #374151;
+    transition: all 0.2s ease;
+    position: relative;
+    min-height: 48px;
+}
+
+.calendar-day:hover {
+    background: #f9fafb;
+}
+
+.calendar-day.selected {
+    background: #3b82f6;
+    color: white;
+    font-weight: 500;
+}
+
+.calendar-day.unavailable {
+    background: #f9fafb;
+    color: #d1d5db;
+    cursor: not-allowed;
+}
+
+.calendar-day.past {
+    background: #f9fafb;
+    color: #d1d5db;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.calendar-day.today {
+    background: #eff6ff;
+    color: #1e40af;
+    font-weight: 500;
+    border-color: #dbeafe;
+}
+
+.calendar-day.selectable {
+    background: #f0f9ff;
+    color: #1e3a8a;
+    border-color: #3b82f6;
+    cursor: pointer;
+}
+
+.calendar-day.selectable:hover {
+    background: #f8fafc;
+    border-color: #3b82f6;
+}
+
+.calendar-day.empty {
+    background: transparent;
+    color: transparent;
+    cursor: default;
+}
+
+/* Durum renklendirmeleri (varsa sunucu/JS tarafı ek sınıflar) */
+.calendar-day.approved {
+    background: #fee2e2; /* açık kırmızı */
+    border-color: #ef4444;
+    color: #991b1b;
+}
+
+.calendar-day.pending {
+    background: #fef3c7; /* açık sarı */
+    border-color: #f59e0b;
+    color: #92400e;
+}
+
+/* Kapalı günler - gri ve tıklanamaz */
+.calendar-day.closed {
+    background: #e5e7eb !important;
+    color: #9ca3af !important;
+    border-color: #d1d5db !important;
+    cursor: not-allowed !important;
+    pointer-events: none !important;
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* Seçilebilir günleri görsel olarak vurgula */
+.calendar-day.selectable::after {
+    content: '';
+    width: 6px;
+    height: 6px;
+    background: #3b82f6;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 6px;
+    right: 6px;
+}
+
+/* Saat Seçimi */
+.time-selection {
+    background: #fff;
+    border: 1px solid #e1e5e9;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 40px;
+}
+
+.time-selection h4 {
+    color: #1a1a1a;
+    font-size: 18px;
+    font-weight: 500;
+    margin: 0 0 20px 0;
+    text-align: center;
+}
+
+.selected-date-display {
+    background: #eff6ff;
+    color: #1e40af;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-weight: 500;
+    margin-bottom: 24px;
+    text-align: center;
+    border: 1px solid #dbeafe;
+}
+
+.time-slots {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 12px;
+}
+
+.time-slot {
+    background: #fff;
+    border: 1px solid #d1d5db;
+    color: #374151;
+    padding: 12px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    text-align: center;
+}
+
+.time-slot:hover {
+    border-color: #3b82f6;
+    background: #f8fafc;
+}
+
+.time-slot.selected {
+    background: #3b82f6;
+    color: white;
+    border-color: #3b82f6;
+}
+
+.time-slot.unavailable {
+    background: #f9fafb;
+    border-color: #e5e7eb;
+    color: #9ca3af;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+/* İki sütunlu yerleşim: Takvim/Saat solda, Form sağda */
+.appointment-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Takvim ve form eşit genişlikte */
+    gap: 24px;
+    align-items: start;
+}
+
+.appointment-layout .layout-left,
+.appointment-layout .layout-right { min-width: 0; }
+
+.appointment-layout .appointment-calendar { margin-bottom: 16px; }
+.appointment-layout .time-selection { margin-bottom: 0; padding: 20px; }
+
+/* Sütun iç düzenleri ve sağ form kartı */
+.appointment-layout .layout-left,
+.appointment-layout .layout-right {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Sağ sütundaki formu kart gibi göster, sol ile görsel genişlik farkını gider */
+.appointment-layout .layout-right .appointment-form {
+    width: 100%;
+    background: #fff;
+    border: 1px solid #e1e5e9;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+/* Form içi bölümleri sadeleştir; kart içinde ekstra kenarlık/padding kaldır */
+.appointment-layout .layout-right .appointment-form .form-section {
+    background: transparent !important;
+    border-left: none !important;
+    padding: 0 !important;
+    margin-bottom: 24px;
+}
+
+/* Takvim Bilgi Notu / Legend */
+.calendar-legend {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 10px 12px;
+    margin-top: 8px;
+    margin-bottom: 12px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #4b5563;
+}
+
+.calendar-legend .legend-item { display: inline-flex; align-items: center; gap: 8px; }
+.calendar-legend .legend-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+}
+.calendar-legend .legend-dot.approved { background: #ef4444; } /* Kırmızı */
+.calendar-legend .legend-dot.pending { background: #f59e0b; } /* Sarı */
+.calendar-legend .legend-dot.selectable { background: #3b82f6; } /* Mavi */
+.calendar-legend .legend-dot.closed { background: #9ca3af; text-decoration: line-through; } /* Gri */
+
+/* Form Alanları - Minimalist Tasarım */
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 500;
+    color: #374151;
+    font-size: 12px; /* Daha küçük label yazısı */
+}
+
+.form-group label.required::after {
+    content: ' *';
+    color: #ef4444;
+}
+
+.form-control {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+    background: #fff;
+    color: #1f2937;
+    transition: all 0.2s ease;
+    -webkit-appearance: none;
+    appearance: none;
+    height: 38px;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.form-control:hover {
+    border-color: #9ca3af;
+}
+
+.form-control::placeholder {
+    color: #9ca3af;
+    font-weight: 400;
+}
+
+/* Select Dropdown */
+select.form-control {
+    cursor: pointer;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%239ca3af' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+    background-position: right 12px center;
+    background-repeat: no-repeat;
+    background-size: 16px;
+    padding-right: 40px;
+}
+
+select.form-control:focus {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%233b82f6' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+}
+
+/* Textarea */
+textarea.form-control {
+    resize: vertical;
+    min-height: 80px;
+    line-height: 1.4;
+}
+
+/* Checkbox */
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 24px 0;
+    padding: 16px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.checkbox-group input[type="checkbox"] {
+    margin: 0;
+    width: 16px;
+    height: 16px;
+    accent-color: #3b82f6;
+    cursor: pointer;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.checkbox-group label {
+    margin: 0;
+    font-size: 13px; /* Daha küçük checkbox label yazısı */
+    line-height: 1.5;
+    color: #4b5563;
+    cursor: pointer;
+    font-weight: 400;
+}
+
+/* Form Düzeni */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px; /* Label ile input/textarea arasında rahat bir boşluk */
+}
+
+/* Form-field içindeki label'ları küçült ve sıkılaştır */
+.form-field label {
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.3;
+    color: #374151;
+    margin-bottom: 2px;
+}
+
+/* Submit Button */
+.submit-btn {
+    background: #3b82f6;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    width: 100%;
+    margin-top: 16px;
+    height: 40px;
+}
+
+.submit-btn:hover {
+    background: #2563eb;
+    transform: translateY(-1px);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+
+.submit-btn:disabled {
+    background: #9ca3af;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Mesajlar */
+.message {
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin: 16px 0;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.message.success {
+    background: #f0fdf4;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+}
+
+.message.error {
+    background: #fef2f2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+}
+
+.message.info {
+    background: #eff6ff;
+    color: #1e40af;
+    border: 1px solid #dbeafe;
+}
+
+/* Loading Animation */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #f3f4f6;
+    border-radius: 50%;
+    border-top-color: #3b82f6;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    /* Tablet ve büyük telefonlarda tek sütun düzenine daha erken geçiş */
+    .appointment-layout {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+}
+@media (max-width: 768px) {
+    .school-form, .appointment-form, .appointment-form-container {
+        max-width: 100%;
+        padding: 0 16px;
+    }
+    
+    .form-title, .appointment-form-container h3 {
+        font-size: 24px;
+        margin-bottom: 24px;
+    }
+    
+    .calendar-header {
+        padding: 16px 20px;
+    }
+    
+    .calendar-title {
+        font-size: 16px;
+    }
+    
+    .calendar-nav {
+        width: 32px;
+        height: 32px;
+        font-size: 12px;
+    }
+    
+    .calendar-day {
+        min-height: 40px;
+        font-size: 13px;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    
+    .time-slots {
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+        gap: 8px;
+    }
+    
+    .time-slot {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+    .appointment-layout {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .form-title, .appointment-form-container h3 {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+    
+    .appointment-calendar,
+    .time-selection {
+        border-radius: 8px;
+        margin-bottom: 24px;
+    }
+    
+    .calendar-header {
+        padding: 12px 16px;
+    }
+    
+    .time-selection {
+        padding: 20px;
+    }
+    
+    .calendar-day {
+        min-height: 36px;
+        font-size: 12px;
+    }
+    
+    .time-slots {
+        grid-template-columns: 1fr 1fr;
+    }
+    .appointment-layout {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+    .form-control {
+        border-width: 2px;
+    }
+    
+    .calendar-day {
+        border-width: 2px;
+    }
+    
+    .time-slot {
+        border-width: 2px;
+    }
+}
+
+/* Basit Modal Stilleri */
+.sf-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    display: none;
+    z-index: 10000;
+}
+
+.sf-modal {
+    background: #fff;
+    border-radius: 12px;
+    max-width: 520px;
+    margin: 10vh auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    overflow: hidden;
+    position: relative;
+}
+
+.sf-modal-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 20px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.sf-modal-title { margin: 0; font-size: 18px; color: #111827; }
+.sf-modal-body { padding: 16px 20px; color: #374151; }
+.sf-modal-footer { padding: 12px 20px; border-top: 1px solid #e5e7eb; text-align: right; }
+
+.sf-modal-close {
+    position: absolute;
+    right: 14px;
+    top: 10px;
+    background: transparent;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    color: #6b7280;
+}
+.sf-modal-close:hover { color: #111827; }
+
+.sf-modal-ok.button {
+    background: #3b82f6;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.sf-modal.sf-success .sf-modal-header { background: #f0fdf4; border-bottom-color: #bbf7d0; }
+.sf-modal.sf-error .sf-modal-header { background: #fef2f2; border-bottom-color: #fecaca; }
+.sf-modal.sf-info .sf-modal-header { background: #eff6ff; border-bottom-color: #dbeafe; }
+
+.sf-modal-icon {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: inline-block;
+}
+.sf-modal .icon-success { background: #22c55e; }
+.sf-modal .icon-error { background: #ef4444; }
+.sf-modal .icon-info { background: #3b82f6; }
+
+/* Focus Indicators */
+.form-control:focus-visible,
+.calendar-day:focus-visible,
+.time-slot:focus-visible,
+.submit-btn:focus-visible {
+    outline: 2px solid #3b82f6;
+    outline-offset: 2px;
+}
+

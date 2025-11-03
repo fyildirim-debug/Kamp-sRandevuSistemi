@@ -1,0 +1,39 @@
+/* Calendar status overrides: approved (green), pending (yellow), closed/unavailable (grey) */
+
+#appointment-calendar .calendar-day.unavailable {
+    background-color: #e5e7eb; /* gri */
+    color: #9ca3af;
+    cursor: not-allowed;
+}
+
+#appointment-calendar .calendar-day.approved {
+    background-color: #dcfce7; /* yeşil arka plan */
+    border-color: #16a34a;
+    position: relative;
+}
+#appointment-calendar .calendar-day.approved::after {
+    content: '';
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #16a34a;
+}
+
+#appointment-calendar .calendar-day.pending {
+    background-color: #fef9c3; /* sarı arka plan */
+    border-color: #f59e0b;
+    position: relative;
+}
+#appointment-calendar .calendar-day.pending::after {
+    content: '';
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #f59e0b;
+}

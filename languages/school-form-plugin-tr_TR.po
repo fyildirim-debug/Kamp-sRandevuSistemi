@@ -1,0 +1,270 @@
+# Turkish translation for School Form Plugin
+# Copyright (C) 2024 School Form Plugin
+# This file is distributed under the same license as the School Form Plugin package.
+msgid ""
+msgstr ""
+"Project-Id-Version: School Form Plugin 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 12:00+0000\n"
+"PO-Revision-Date: 2024-01-01 12:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Turkish\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: school-form-plugin.php:85
+msgid "Gönderiliyor..."
+msgstr "Gönderiliyor..."
+
+#: school-form-plugin.php:86
+msgid "Bir hata oluştu. Lütfen tekrar deneyin."
+msgstr "Bir hata oluştu. Lütfen tekrar deneyin."
+
+#: school-form-plugin.php:87
+msgid "Form başarıyla gönderildi!"
+msgstr "Form başarıyla gönderildi!"
+
+#: school-form-plugin.php:110
+msgid "Bu kaydı silmek istediğinizden emin misiniz?"
+msgstr "Bu kaydı silmek istediğinizden emin misiniz?"
+
+#: school-form-plugin.php:111
+msgid "Seçilen kayıtları silmek istediğinizden emin misiniz?"
+msgstr "Seçilen kayıtları silmek istediğinizden emin misiniz?"
+
+#: school-form-plugin.php:112
+msgid "Siliniyor..."
+msgstr "Siliniyor..."
+
+#: school-form-plugin.php:113
+msgid "Dışa aktarılıyor..."
+msgstr "Dışa aktarılıyor..."
+
+#: school-form-plugin.php:123
+msgid "Veriler"
+msgstr "Veriler"
+
+#: school-form-plugin.php:124
+msgid "Ayarlar"
+msgstr "Ayarlar"
+
+#: includes/class-frontend.php:45
+msgid "Okul Adı"
+msgstr "Okul Adı"
+
+#: includes/class-frontend.php:50
+msgid "Sınıf Numarası"
+msgstr "Sınıf Numarası"
+
+#: includes/class-frontend.php:75
+msgid "Güvenlik kontrolü başarısız."
+msgstr "Güvenlik kontrolü başarısız."
+
+#: includes/class-frontend.php:85
+msgid "Lütfen tüm alanları doğru şekilde doldurun."
+msgstr "Lütfen tüm alanları doğru şekilde doldurun."
+
+#: includes/class-frontend.php:105
+msgid "Form gönderilirken bir hata oluştu."
+msgstr "Form gönderilirken bir hata oluştu."
+
+#: includes/class-admin.php:25
+msgid "Okul Formları"
+msgstr "Okul Formları"
+
+#: includes/class-admin.php:85
+msgid "Okul Form Verileri"
+msgstr "Okul Form Verileri"
+
+#: includes/class-admin.php:90
+msgid "Ara:"
+msgstr "Ara:"
+
+#: includes/class-admin.php:93
+msgid "Okul adı veya sınıf ara..."
+msgstr "Okul adı veya sınıf ara..."
+
+#: includes/class-admin.php:94
+msgid "Ara"
+msgstr "Ara"
+
+#: includes/class-admin.php:100
+msgid "Toplam %d kayıt bulundu."
+msgstr "Toplam %d kayıt bulundu."
+
+#: includes/class-admin.php:103
+msgid "\"%s\" için arama sonuçları"
+msgstr "\"%s\" için arama sonuçları"
+
+#: includes/class-admin.php:110
+msgid "ID"
+msgstr "ID"
+
+#: includes/class-admin.php:111
+msgid "Okul Adı"
+msgstr "Okul Adı"
+
+#: includes/class-admin.php:112
+msgid "Sınıf Numarası"
+msgstr "Sınıf Numarası"
+
+#: includes/class-admin.php:113
+msgid "Gönderim Tarihi"
+msgstr "Gönderim Tarihi"
+
+#: includes/class-admin.php:114
+msgid "IP Adresi"
+msgstr "IP Adresi"
+
+#: includes/class-admin.php:115
+msgid "İşlemler"
+msgstr "İşlemler"
+
+#: includes/class-admin.php:135
+msgid "Sil"
+msgstr "Sil"
+
+#: includes/class-admin.php:142
+msgid "Henüz form verisi bulunmuyor."
+msgstr "Henüz form verisi bulunmuyor."
+
+#: templates/form-display.php:15
+msgid "Okul bilgilerinizi girmek için aşağıdaki formu kullanın."
+msgstr "Okul bilgilerinizi girmek için aşağıdaki formu kullanın."
+
+#: templates/form-display.php:25
+msgid "Okul adınızı yazın (en az 3 karakter)"
+msgstr "Okul adınızı yazın (en az 3 karakter)"
+
+#: templates/form-display.php:35
+msgid "Sınıf numaranızı seçin (1-12 arası)"
+msgstr "Sınıf numaranızı seçin (1-12 arası)"
+
+#: templates/admin-list.php:15
+msgid "Yeni Ekle"
+msgstr "Yeni Ekle"
+
+#: templates/admin-list.php:20
+msgid "Tümünü Seç"
+msgstr "Tümünü Seç"
+
+#: templates/admin-list.php:25
+msgid "Seçilenleri Sil"
+msgstr "Seçilenleri Sil"
+
+#: templates/admin-list.php:30
+msgid "Dışa Aktar"
+msgstr "Dışa Aktar"
+
+#: templates/admin-list.php:40
+msgid "Arama temizle"
+msgstr "Arama temizle"
+
+#: templates/admin-list.php:85
+msgid "Detayları Görüntüle"
+msgstr "Detayları Görüntüle"
+
+#: templates/admin-list.php:105
+msgid "Kayıt Detayları"
+msgstr "Kayıt Detayları"
+
+#: templates/admin-list.php:110
+msgid "Kapat"
+msgstr "Kapat"
+
+# Form validation messages
+msgid "Okul adı en az 3 karakter olmalıdır."
+msgstr "Okul adı en az 3 karakter olmalıdır."
+
+msgid "Okul adı en fazla 100 karakter olabilir."
+msgstr "Okul adı en fazla 100 karakter olabilir."
+
+msgid "Okul adında geçersiz karakterler bulunuyor."
+msgstr "Okul adında geçersiz karakterler bulunuyor."
+
+msgid "Sınıf numarası 1-12 arasında olmalıdır."
+msgstr "Sınıf numarası 1-12 arasında olmalıdır."
+
+msgid "Lütfen geçerli bir sınıf numarası girin."
+msgstr "Lütfen geçerli bir sınıf numarası girin."
+
+# Success messages
+msgid "Form başarıyla gönderildi! Teşekkür ederiz."
+msgstr "Form başarıyla gönderildi! Teşekkür ederiz."
+
+msgid "Kayıt başarıyla silindi."
+msgstr "Kayıt başarıyla silindi."
+
+msgid "Seçilen kayıtlar başarıyla silindi."
+msgstr "Seçilen kayıtlar başarıyla silindi."
+
+msgid "Veriler başarıyla dışa aktarıldı."
+msgstr "Veriler başarıyla dışa aktarıldı."
+
+# Error messages
+msgid "Kayıt silinirken bir hata oluştu."
+msgstr "Kayıt silinirken bir hata oluştu."
+
+msgid "Dışa aktarma işlemi başarısız oldu."
+msgstr "Dışa aktarma işlemi başarısız oldu."
+
+msgid "Geçersiz işlem."
+msgstr "Geçersiz işlem."
+
+# Admin menu and settings
+msgid "Form Ayarları"
+msgstr "Form Ayarları"
+
+msgid "Form Başlığı"
+msgstr "Form Başlığı"
+
+msgid "Gönder Butonu Metni"
+msgstr "Gönder Butonu Metni"
+
+msgid "Başarı Mesajı"
+msgstr "Başarı Mesajı"
+
+msgid "Ayarları Kaydet"
+msgstr "Ayarları Kaydet"
+
+msgid "Ayarlar başarıyla kaydedildi."
+msgstr "Ayarlar başarıyla kaydedildi."
+
+# Pagination
+msgid "İlk"
+msgstr "İlk"
+
+msgid "Önceki"
+msgstr "Önceki"
+
+msgid "Sonraki"
+msgstr "Sonraki"
+
+msgid "Son"
+msgstr "Son"
+
+msgid "%1$s / %2$s sayfa"
+msgstr "%1$s / %2$s sayfa"
+
+# Export functionality
+msgid "CSV olarak dışa aktar"
+msgstr "CSV olarak dışa aktar"
+
+msgid "Excel olarak dışa aktar"
+msgstr "Excel olarak dışa aktar"
+
+msgid "PDF olarak dışa aktar"
+msgstr "PDF olarak dışa aktar"
+
+# Help texts
+msgid "Bu form okul bilgilerinizi toplamak için kullanılır."
+msgstr "Bu form okul bilgilerinizi toplamak için kullanılır."
+
+msgid "Tüm alanlar zorunludur."
+msgstr "Tüm alanlar zorunludur."
+
+msgid "Verileriniz güvenli bir şekilde saklanır."
+msgstr "Verileriniz güvenli bir şekilde saklanır."

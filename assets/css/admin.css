@@ -1,0 +1,289 @@
+/**
+ * School Form Plugin - Admin Styles
+ * 
+ * @package SchoolFormPlugin
+ */
+
+/* Admin Page Improvements */
+.school-forms-admin .wrap {
+    margin-right: 20px;
+}
+
+.school-forms-admin .wp-heading-inline {
+    margin-bottom: 20px;
+}
+
+/* Search Form Styling */
+.school-forms-admin .search-form {
+    margin-bottom: 20px;
+}
+
+.school-forms-admin .search-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+}
+
+.school-forms-admin .search-box input[type="search"] {
+    min-width: 300px;
+    padding: 8px 12px;
+}
+
+.school-forms-admin .search-box .button {
+    height: auto;
+    padding: 8px 16px;
+}
+
+/* Table Improvements */
+.school-forms-admin .wp-list-table {
+    margin-top: 10px;
+}
+
+.school-forms-admin .wp-list-table th {
+    font-weight: 600;
+}
+
+.school-forms-admin .wp-list-table .column-id {
+    width: 60px;
+}
+
+.school-forms-admin .wp-list-table .column-school {
+    width: 25%;
+}
+
+.school-forms-admin .wp-list-table .column-class {
+    width: 15%;
+}
+
+.school-forms-admin .wp-list-table .column-date {
+    width: 20%;
+}
+
+.school-forms-admin .wp-list-table .column-ip {
+    width: 15%;
+}
+
+.school-forms-admin .wp-list-table .column-actions {
+    width: 10%;
+}
+
+/* Action Buttons */
+.school-forms-admin .button-link-delete {
+    color: #d63638;
+    text-decoration: none;
+    border-color: #d63638;
+}
+
+.school-forms-admin .button-link-delete:hover {
+    background-color: #d63638;
+    color: #fff;
+}
+
+/* Top Actions Bar */
+.school-forms-admin .tablenav.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.school-forms-admin .tablenav .alignleft p {
+    margin: 0;
+    color: #666;
+    font-size: 13px;
+}
+
+.school-forms-admin .tablenav .alignright {
+    display: flex;
+    gap: 10px;
+}
+
+/* Export Button */
+.school-forms-admin #export-data {
+    background: #00a32a;
+    border-color: #00a32a;
+    color: #fff;
+}
+
+.school-forms-admin #export-data:hover {
+    background: #008a20;
+    border-color: #008a20;
+}
+
+/* No Items Message */
+.school-forms-admin .no-items {
+    text-align: center;
+    padding: 40px 20px;
+    color: #666;
+    font-style: italic;
+}
+
+/* Pagination Improvements */
+.school-forms-admin .tablenav-pages {
+    margin: 20px 0;
+}
+
+.school-forms-admin .tablenav-pages .page-numbers {
+    padding: 8px 12px;
+    margin: 0 2px;
+    text-decoration: none;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    background: #fff;
+    color: #0073aa;
+}
+
+.school-forms-admin .tablenav-pages .page-numbers:hover {
+    background: #f0f0f1;
+}
+
+.school-forms-admin .tablenav-pages .page-numbers.current {
+    background: #0073aa;
+    color: #fff;
+    border-color: #0073aa;
+}
+
+/* Settings Page */
+.school-forms-settings .form-table th {
+    width: 200px;
+    padding-left: 0;
+}
+
+.school-forms-settings .form-table td {
+    padding-left: 20px;
+}
+
+.school-forms-settings .regular-text {
+    width: 400px;
+}
+
+.school-forms-settings .large-text {
+    width: 500px;
+}
+
+.school-forms-settings .description {
+    color: #666;
+    font-style: italic;
+    margin-top: 5px;
+}
+
+/* Success/Error Messages */
+.school-forms-admin .notice {
+    margin: 15px 0;
+}
+
+.school-forms-admin .notice p {
+    margin: 0.5em 0;
+}
+
+/* Loading States */
+.school-forms-admin .loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.school-forms-admin .spinner {
+    float: none;
+    margin: 0 5px;
+}
+
+/* Responsive Improvements */
+@media screen and (max-width: 1200px) {
+    .school-forms-admin .search-box input[type="search"] {
+        min-width: 250px;
+    }
+}
+
+@media screen and (max-width: 960px) {
+    .school-forms-admin .tablenav.top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .school-forms-admin .tablenav .alignright {
+        align-self: flex-end;
+    }
+    
+    .school-forms-admin .search-box {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .school-forms-admin .search-box input[type="search"] {
+        min-width: 200px;
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 782px) {
+    .school-forms-admin .wp-list-table .column-ip,
+    .school-forms-admin .wp-list-table .column-date {
+        display: none;
+    }
+    
+    .school-forms-admin .wp-list-table .column-school {
+        width: 40%;
+    }
+    
+    .school-forms-admin .wp-list-table .column-class {
+        width: 25%;
+    }
+    
+    .school-forms-admin .wp-list-table .column-actions {
+        width: 20%;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .school-forms-admin .search-box input[type="search"] {
+        min-width: 150px;
+    }
+    
+    .school-forms-admin .tablenav .alignright {
+        width: 100%;
+    }
+    
+    .school-forms-admin #export-data {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* Dark Mode Support for Admin */
+@media (prefers-color-scheme: dark) {
+    .school-forms-admin .tablenav.top {
+        border-bottom-color: #3c434a;
+    }
+    
+    .school-forms-admin .tablenav .alignleft p {
+        color: #c3c4c7;
+    }
+    
+    .school-forms-admin .no-items {
+        color: #c3c4c7;
+    }
+}
+
+/* Print Styles for Admin */
+@media print {
+    .school-forms-admin .tablenav,
+    .school-forms-admin .column-actions,
+    .school-forms-admin .search-form {
+        display: none;
+    }
+    
+    .school-forms-admin .wp-list-table {
+        border-collapse: collapse;
+    }
+    
+    .school-forms-admin .wp-list-table th,
+    .school-forms-admin .wp-list-table td {
+        border: 1px solid #000;
+        padding: 8px;
+    }
+}
